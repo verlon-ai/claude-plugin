@@ -1,12 +1,12 @@
 ---
 description: Check that Claude Code's connection to Verlon is healthy
-allowed-tools: Bash(verlon *), Bash(npx -y @verlon-ai/cli@latest *)
+allowed-tools: Bash(npx -y @verlon-ai/cli@latest *)
 ---
 
 Check this Claude config's Verlon connection.
 
-1. Run `verlon doctor --format table` (or
-   `npx -y @verlon-ai/cli@latest doctor --format table`). It
+1. Run `npx -y @verlon-ai/cli@latest doctor --format table` (never a `verlon` on
+   PATH: an older global install would answer instead). It
    checks the sign-in and network, and, when this config is connected,
    that Claude Code's usage reaches Verlon: sessions recorded, turns
    grouping, costs accruing.
