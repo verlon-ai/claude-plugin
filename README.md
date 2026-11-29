@@ -13,9 +13,15 @@ CLI via `npx`). Check with `node --version`; install via
 
 ## Install
 
-**Slash commands** — open Claude Code and run these **one at a time**
-(the first registers Verlon's plugin source on your machine — nothing
-is published anywhere; the second installs the plugin from it):
+**One command** — open Claude Code and run (Claude Code 2.1.275 or
+later; it registers Verlon's plugin source on your machine and installs
+the plugin from it — nothing is published anywhere):
+
+```
+/plugin install verlon --marketplace verlon-ai/claude-plugin
+```
+
+On an older Claude Code, run these one at a time instead:
 
 ```
 /plugin marketplace add https://github.com/verlon-ai/claude-plugin
@@ -37,8 +43,9 @@ Then run:
 /verlon:connect
 ```
 
-…and restart Claude Code. Settings are read at process start, so a new
-chat is not a restart; in VS Code, reload the window. Connect asks
+…and do the one step it ends with: send your next message, or restart
+Claude Code (a new chat is not a restart; in VS Code, reload the
+window). Connect asks
 nothing: it uses your account's Claude Code setup and writes Claude
 Code's user settings for the active Claude config (never anything inside
 a repository). Your sessions then appear on the dashboard within seconds.
