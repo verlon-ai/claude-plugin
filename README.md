@@ -61,11 +61,6 @@ a repository). Your sessions then appear on the dashboard within seconds.
 | `/verlon:doctor` | Check the connection: sessions, turns and costs reaching Verlon, and which account everything belongs to |
 | `/verlon:disconnect` | Restore Claude Code's settings and revoke the key connect made. The session stops going through Verlon from its next message: it carries on with your own Claude login (run `/login` if you have none), then restart |
 
-The plugin also ships a session-start guard: if a session is still
-routing through Verlon after a disconnect (env vars are process-held —
-a new chat is not a restart), it warns automatically until the process
-actually restarts.
-
 The plugin also bundles the Verlon MCP server, so you can simply ask —
 "switch my model to gpt-4o", "how much did this session cost?" — and
 Claude will use the Verlon tools. The slash commands remain the
