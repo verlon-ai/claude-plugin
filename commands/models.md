@@ -9,5 +9,5 @@ Run `npx -y @verlon-ai/cli@latest models --format table` (never a `verlon` on
 PATH: an older global install would answer instead) and present the
 output: live model ids per
 provider, with pricing and capability scores. Mention that
-`/verlon:switch <model-id>` makes one of them this repository's (or, outside a repository, this folder's) model
+`/verlon:model use <model-id>` makes one of them this repository's (or, with no git remote, this folder's) model
 through Verlon.
