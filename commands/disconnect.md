@@ -1,6 +1,6 @@
 ---
 description: Disconnect Claude Code from Verlon (restores your settings)
-allowed-tools: Bash(verlon *), Bash(npx -y @verlon-ai/cli@latest *)
+allowed-tools: Bash(npx -y @verlon-ai/cli@latest *)
 ---
 
 Disconnect Claude Code from Verlon. The removal logic is entirely in the
@@ -16,8 +16,8 @@ yourself.
    they need to run `/login`. Then restart Claude Code so everything
    starts clean: a new chat is not a restart; in VS Code, reload the
    window.
-2. Run `verlon disconnect --format table`. If `verlon` is not installed,
-   run `npx -y @verlon-ai/cli@latest disconnect --format table` instead.
+2. Run `npx -y @verlon-ai/cli@latest disconnect --format table`, never a `verlon`
+   on PATH (an older global install would answer instead).
 3. If it reports nothing to disconnect, relay that: this Claude config
    isn't connected.
 4. On success, relay the CLI's output, including its note (it restores
