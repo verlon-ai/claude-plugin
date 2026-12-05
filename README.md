@@ -55,16 +55,11 @@ a repository). Your sessions then appear on the dashboard within seconds.
 | Command | What it does |
 | --- | --- |
 | `/verlon:connect` | Connect Claude Code to Verlon, then restart |
-| `/verlon:switch on` / `off` | Move Claude Code to Verlon, or back to your Claude plan; takes effect next message, no restart |
-| `/verlon:switch <model>` | Pick the model this repository (or folder) runs on through Verlon |
+| `/verlon:switch on` / `off` | Move this folder's Claude Code to Verlon, or back to your Claude plan (`--all`: every session on the computer); takes effect next message, no restart |
+| `/verlon:model use <model-or-category>` | Pick the model or category this repository (or folder, with no git remote) runs on through Verlon; `--all`, `--role`; also `clear`, `show`, `categories` |
 | `/verlon:models` | List the models, with live pricing and capability scores |
 | `/verlon:doctor` | Check the connection: sessions, turns and costs reaching Verlon, and which account everything belongs to |
 | `/verlon:disconnect` | Restore Claude Code's settings and revoke the key connect made. The session stops going through Verlon from its next message: it carries on with your own Claude login (run `/login` if you have none), then restart |
-
-The plugin also ships a session-start guard: if a session is still
-routing through Verlon after a disconnect (env vars are process-held —
-a new chat is not a restart), it warns automatically until the process
-actually restarts.
 
 The plugin also bundles the Verlon MCP server, so you can simply ask —
 "switch my model to gpt-4o", "how much did this session cost?" — and
